@@ -6,7 +6,7 @@ A modern web application that allows users to generate stunning images from text
 
 ## 🌐 Live Demo
 
--   🔗 [Frontend Demo](https://image-20tdd0x9b-eyobed9s-projects.vercel.app) 
+-   🔗 [Frontend Demo](https://image-5r4llkke2-eyobed9s-projects.vercel.app) 
 
 ---
 
