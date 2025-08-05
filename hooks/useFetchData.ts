@@ -1,6 +1,10 @@
 import { ImageProps } from "@/interfaces";
 import { useState } from "react";
 
+export type FetchResponse = {
+	message: string;
+};
+
 const useFetchData = <T, R extends { prompt: string }>() => {
 	const [isLoading, setIsLoading] = useState<boolean>(false);
 	const [responseData, setResponseData] = useState<T | null>(null);
@@ -23,11 +27,11 @@ const useFetchData = <T, R extends { prompt: string }>() => {
 				throw new Error("Failed to fetch data");
 			}
 
-			const result = await resp.json();
+			const result: T = await resp.json();
 			setResponseData(result);
 			setGeneratedImages((prev) => [
 				...prev,
-				{ imageUrl: result?.message, prompt: body.prompt },
+				{ imageUrl: (result as any)?.message, prompt: body.prompt }, // optionally refine this
 			]);
 		} catch (err) {
 			setError((err as Error).message);
@@ -37,12 +41,12 @@ const useFetchData = <T, R extends { prompt: string }>() => {
 	};
 
 	return {
-		isLoading, 
+		isLoading,
 		responseData,
 		error,
 		fetchData,
-		generatedImages
-	}
+		generatedImages,
+	};
 };
 
 export default useFetchData;

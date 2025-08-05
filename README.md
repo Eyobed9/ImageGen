@@ -6,7 +6,7 @@ A modern web application that allows users to generate stunning images from text
 
 ## 🌐 Live Demo
 
--   🔗 [Frontend Demo](#) <!-- Add your deployed frontend URL here -->
+-   🔗 [Frontend Demo](https://image-20tdd0x9b-eyobed9s-projects.vercel.app) 
 
 ---
 
@@ -167,7 +167,7 @@ This project is licensed under the [MIT License](./LICENSE).
 Contributions are welcome! Please fork the repo and open a pull request.
 
 ```bash
-git clone https://github.com/Eyobed9/image-gen-app.git
+git clone https://github.com/Eyobed9/ImageGen.git
 git checkout -b feature/feature-name
 ```
 

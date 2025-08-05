@@ -16,4 +16,8 @@ export type RequestProps = {
 	prompt: string;
 }
 
+export interface FetchResponse {
+	message: string;
+}
+
 export type ImageProps = Pick<GeneratedImageProps, "imageUrl" | "prompt">;
